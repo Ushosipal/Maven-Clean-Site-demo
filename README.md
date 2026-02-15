@@ -1,8 +1,8 @@
-\# Maven Clean \& Site Lifecycle Practical
+# Maven Clean \& Site Lifecycle Practical
 
 
 
-\## Project Description
+## Project Description
 
 This project demonstrates Maven Clean, Default, and Site lifecycles.
 
@@ -12,43 +12,43 @@ This project demonstrates Maven Clean, Default, and Site lifecycles.
 
 
 
-\## Maven Commands Used
+## Maven Commands Used
 
 
 
-\### 1. Compile
+### 1. Compile
 
 mvn compile
 
-\- Compiles Java source files
+- Compiles Java source files
 
-\- Creates target/classes
+- Creates target/classes
 
 
 
-\### 2. Package
+### 2. Package
 
 mvn package
 
-\- Creates JAR file in target folder
+- Creates JAR file in target folder
 
 
 
-\### 3. Clean
+### 3. Clean
 
 mvn clean
 
-\- Deletes target folder
+- Deletes target folder
 
 
 
-\### 4. Site
+### 4. Site
 
 mvn site
 
-\- Generates project documentation
+- Generates project documentation
 
-\- Creates target/site folder
+- Creates target/site folder
 
 
 
@@ -56,33 +56,33 @@ mvn site
 
 
 
-\## Difference Between Clean and Default Lifecycle
+## Difference Between Clean and Default Lifecycle
 
 
 
 Clean Lifecycle:
 
-\- Deletes previous build files
+- Deletes previous build files
 
-\- Removes target directory
+- Removes target directory
 
 
 
 Default Lifecycle:
 
-\- Compiles code
+- Compiles code
 
-\- Runs tests
+- Runs tests
 
-\- Packages project into JAR
+- Packages project into JAR
 
 
 
 Site Lifecycle:
 
-\- Generates project documentation
+- Generates project documentation
 
-\- Creates target/site folder
+- Creates target/site folder
 
 
 
